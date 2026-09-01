@@ -18,8 +18,8 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.36.3",
     "@azure/openai": "^2.0.0",
-    "@langchain/community": "^0.3.27",
-    "@langchain/core": "^0.3.36",
+    "@langchain/community": "^1.1.18",
+    "@langchain/core": "^0.3.80",
     "@langchain/ollama": "^0.1.5",
     "@langchain/openai": "^0.4.2",
     "@llama-node/llama-cpp": "^0.1.6",
@@ -33,19 +33,19 @@
     "highlight.js": "^11.11.1",
     "jotai": "^2.10.3",
     "jszip": "^3.10.1",
-    "langchain": "^0.3.13",
+    "langchain": "^1.4.0",
     "mammoth": "^1.9.0",
     "marked": "^15.0.6",
-    "next": "^14.2.23",
+    "next": "^15.5.18",
     "node-fetch": "^3.3.2",
-    "node-llama-cpp": "^3.4.2",
-    "officeparser": "^4.2.0",
+    "node-llama-cpp": "^3.18.1",
+    "officeparser": "^7.0.3",
     "openai": "^4.83.0",
     "pdf-parse": "^1.1.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "replicate": "^0.29.4",
-    "sqlite3": "^5.1.7"
+    "sqlite3": "^6.0.1"
   },
   "engines": {
     "node": ">=18"
